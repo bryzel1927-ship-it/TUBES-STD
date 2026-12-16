@@ -1,10 +1,10 @@
 LAPORAN TUGAS BESAR STRUKTUR DATA
 
-TAHAP 1 — KONSULTASI DOKTER DAN PASIEN (TOPIK 12)
+TAHAP 1 - KONSULTASI DOKTER DAN PASIEN (TOPIK 12)
 
 Mata Kuliah: Struktur Data
 
-Topik: 12 — Konsultasi Dokter dan Pasien (MLL-02)
+Topik: 12 - Konsultasi Dokter dan Pasien (MLL-02)
 
 Anggota Kelompok:
 
